@@ -20,7 +20,7 @@
 
 ## 安装到其他电脑
 
-在已登录且能访问本私有仓库的环境中，可以请 Codex 执行下面的指令。
+仓库已公开。可以在另一台电脑上把下面的指令发给 Codex。
 
 > $skill-installer 把 https://github.com/yijinqiu/mir-archviz 仓库根目录的技能安装到全局技能目录，名称为 mir-archviz。
 
