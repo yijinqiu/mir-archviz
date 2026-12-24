@@ -1,0 +1,4 @@
+interface:
+  display_name: "MIR 建筑意境出图"
+  short_description: "将建筑与场地、光线和日常叙事结合，生成保留设计的意境效果图"
+  default_prompt: "使用 $mir-archviz，把我的建筑底图转成有场所感的意境效果图，保留建筑形体与机位。"
